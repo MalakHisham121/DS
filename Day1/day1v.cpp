@@ -1,4 +1,6 @@
 #include <iostream>
+#include <stdexcept>
+#include<string>
 using namespace std;
 
 
@@ -17,7 +19,7 @@ class MyVector {
     T* arr;
     void adjustCap(){
         capacity*=2;
-        int * newArr = new T [capacity];
+        T * newArr = new T [capacity];
         for(int i =0;i<count;i++){
             newArr[i] = arr[i];
         }
@@ -82,7 +84,7 @@ int main(){
     v2.push_back(3.14);
     v2.push_back(2.71);
     v2.push_back(1.41);
-    cout << "v2[2]: " << v2[2] << ", cap: " << v2.getCapacity() << endl;
+   // cout << "v2[2]: " << v2[2] << ", cap: " << v2.getCapacity() << endl;
 
     MyVector<Customer> cus;
     cus.push_back(Customer(1, "Sara"));

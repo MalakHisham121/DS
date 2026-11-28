@@ -1,4 +1,5 @@
 #include <iostream>
+
 using namespace std;
 
 class Node {
@@ -136,6 +137,7 @@ public:
             counter++;
             curr = curr->next;
         }
+        return counter;
 
     }
     int GetDataByIndex(int index){
@@ -184,6 +186,31 @@ public:
 
 
 int main(){
-    
+    LinkedList list;
+
+    list.insertAtHead(20);
+    list.insertAtHead(10);
+    list.insertAtTail(30);
+    list.insertAtTail(40);
+    list.display(); 
+
+    list.InsertAfter(20, 25);
+    list.InsertBefore(10, 5);
+    list.InsertBefore(40, 35);
+    list.display(); 
+
+    cout << "Count: " << list.GetCount() << endl;
+    cout << "Search 25: " << (list.search(25) ? "Found" : "Not found") << endl;
+    cout << "Data at index 2: " << list.GetDataByIndex(2) << endl;
+
+    list[2] = 99;
+    cout << "Modified index 2 via []: " << list[2] << endl;
+    list.display();
+
+    list.deleteValue(5);
+    list.deleteValue(99);
+    list.deleteValue(40);
+    list.display();
+    cout << "Count after deletes: " << list.GetCount() << endl;
 
 }
