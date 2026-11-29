@@ -1,6 +1,10 @@
 #include <iostream>
 
+
 using namespace std;
+
+// command to run 
+//  g++ -std=c++17 lab2.cpp -o lab2 ; ./lab2
 
 class Node {
 public:

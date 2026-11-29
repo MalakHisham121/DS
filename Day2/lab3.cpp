@@ -2,6 +2,9 @@
 
 using namespace std;
 
+// command to run 
+// g++ -std=c++17 lab3.cpp -o lab3 ; ./lab3
+
 class CircularQueue{
     int * arr;
     int head , tail;
@@ -67,28 +70,33 @@ class CircularQueue{
 
 
 int main(){
+   
     CircularQueue q;
-    cout << "Empty: " << q.empty() << ", Size: " << q.size() << endl;
+    cout << q.empty() << " " << q.size() << endl;
 
     q.enqueue(10);
     q.enqueue(20);
     q.enqueue(30);
-    cout << "Front: " << q.front() << ", Back: " << q.back() << ", Size: " << q.size() << endl;
+    cout << q.front() << " " << q.back() << " " << q.size() << endl;
 
     q.dequeue();
     q.dequeue();
-    cout << "After 2 dequeues -> Front: " << q.front() << ", Back: " << q.back() << ", Size: " << q.size() << endl;
+    cout << q.front() << " " << q.back() << " " << q.size() << endl;
 
     q.enqueue(40);
     q.enqueue(50);
     q.enqueue(60);
     q.enqueue(70);
-    cout << "Full: " << q.full() << ", Size: " << q.size() << endl;
-    cout << "Front: " << q.front() << ", Back: " << q.back() << endl;
+    cout << q.full() << " " << q.size() << endl;
+    cout << q.front() << " " << q.back() << endl;
 
-    while(!q.empty()){
+    while (!q.empty()) {
         cout << q.front() << " ";
         q.dequeue();
     }
-cout << endl << "Empty after drain: " << q.empty() << ", Size: " << q.size() << endl;
+    cout << endl;
+    cout << q.empty() << " " << q.size() << endl;
+
+    return 0;
+
 }

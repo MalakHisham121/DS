@@ -1,5 +1,8 @@
 #include <iostream>
 
+// command to use 
+//  g++ -std=c++17 lab1.cpp -o lab1 ; ./lab1
+
 using namespace std;
 
 class Node {
