@@ -129,7 +129,7 @@ public:
 
 
 int main(){
-    // These are names of my brother and sisters , I like them alot :)
+    // These are names of my brother and sisters , I love    them alot :)
     Dictionary<int> scores(5);
     scores.insert("Safa", 95);
     scores.insert("Doha", 88);
